@@ -6,7 +6,7 @@ Malaviya National Institute of Technology Jaipur
 ## About Me
 Strong hold of dsa and problem solving(language cpp).
 Building AI systems that solve real problems.
-Strong background in mathematics, machine learning, and NLP.
+Strong background in mathematics, machine learning, RAG bases systems and agentic AI.
 
 ## Current Project
 **Agentic AI Chatbot for Industrial Manual Interpretation**
